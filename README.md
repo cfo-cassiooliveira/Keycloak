@@ -14,7 +14,7 @@ extensões (SPIs) do Workspace:
 Os logs vão para o **Graylog** com fallback local da auditoria ([ADR-0004](doc/adr/0004-logs-graylog-com-fallback.md)) e o código é
 analisado no **SonarQube** (projeto `keycloak`).
 
-Planejamento: [spec](doc/spec.md) · [plano](doc/plan.md) · [tarefas](doc/tasks.md) · [ADRs](doc/adr/).
+Documentação: [resumo da especificação](doc/summary.md) · [ADRs](doc/adr/) · [referência](doc/reference.md).
 
 Sumário: [Requisitos](#requisitos-da-máquina) · [Como usar](#como-usar) · [Migração do Legado](#migração-dos-usuários-do-legado) · [Graylog](#graylog) · [Tema](#tema-de-login) · [Novo SPI](#como-criar-um-novo-spi) · [Pendências](#pendências) · [Grafana](#grafana)
 
@@ -85,7 +85,7 @@ exato `http://localhost:4300/bff/signin-oidc`, sem password grant). A conta de s
 (`provisioning/workspace-user-profile.json`, editáveis só por admin). O segredo `KC_CADASTRO_CLIENT_SECRET` é gerado
 pelo `generate-env.sh` e aplicado pelo provisioner; o mesmo valor vai para o `.env` do cadastro.
 
-**Importação em lote** ([spec 002 do rabbitmq](https://github.com/cfo-cassiooliveira/rabbitmq/blob/master/docs/specs/002-uso-pelos-projetos/spec.md), ADR-0006 de lá): o
+**Importação em lote** ([spec 002 do rabbitmq](https://github.com/cfo-cassiooliveira/rabbitmq/blob/master/docs/specs/002-uso-pelos-projetos/summary.md), ADR-0006 de lá): o
 realm entrega o client confidencial `cadastro-importer`, só com conta de serviço (client credentials; sem Authorization
 Code, implícito nem password grant; `fullScopeAllowed=false`, nenhuma realm role no escopo). A conta de serviço tem só
 `view-users` e `manage-users` do `realm-management` (nada de `manage-realm` ou `manage-clients`) e precisa pedir
@@ -110,7 +110,7 @@ rode o provisioner (`docker compose up -d --build`): o mapper depende da extens�
 introspecção de quem está na audiência do token, e o `cadastro` não está na `aud` dos próprios tokens: hoje ele lê o
 claim no ID token, no access token ou no userinfo.
 
-**Investigação em logs** ([spec 001 do graylog](https://github.com/cfo-cassiooliveira/graylog/blob/master/docs/specs/001-pseudonimizacao-logs/spec.md)): a realm role
+**Investigação em logs** ([spec 001 do graylog](https://github.com/cfo-cassiooliveira/graylog/blob/master/docs/specs/001-pseudonimizacao-logs/summary.md)): a realm role
 `log-investigator` libera, no Cadastro (policy `logs:investigate`), a geração de consultas por token no Graylog. Ela
 nunca é padrão: atribua só a pessoas nomeadas (Admin Console → realm `workspace` → Users → Role mapping). O login
 (fluxo `workspace-browser`) e o reset de senha (fluxo `workspace-reset-credentials`) exigem OTP de quem tem a role (`admin` também exige OTP, RN-12);

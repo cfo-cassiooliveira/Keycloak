@@ -5,7 +5,7 @@
 - **Decisores**: responsável técnico
 - **Artigos da Constituição relacionados**: Art. IV.1 (LGPD, minimização), Art. IV.3, Art. IX
 - **Relacionados**: [ADR-0006](0006-migracao-sob-demanda-do-legado.md) (migração sob demanda), tarefa P3 da
-  [spec 002 do rabbitmq](../../../rabbitmq/docs/specs/002-uso-pelos-projetos/tasks.md)
+  [spec 002 do rabbitmq](../../../rabbitmq/docs/specs/002-uso-pelos-projetos/summary.md)
 
 ## Contexto
 
