@@ -23,9 +23,9 @@ shell e templates FreeMarker não têm analisador no SonarQube Community.
    ShellCheck; templates FTL são cobertos pelos testes de integração e E2E.
 4. **Trivy** falha o CI em vulnerabilidade HIGH/CRITICAL com correção disponível. Exceção só no `.trivyignore.yaml`, com
    justificativa e **prazo de expiração**: ao vencer, o CI volta a falhar e a decisão é revista.
-5. Exceção vigente: **CVE-2026-102554** (Guava 33.6.0 empacotado na imagem oficial do Keycloak 26.8.2, corrigido no
-   Guava 33.7.2). Não há Keycloak com a correção em 2026-11-12, e trocar bibliotecas internas da imagem oficial cria uma
-   combinação não suportada pelo projeto Keycloak. Prazo: 2026-12-12 ou o próximo upgrade do Keycloak, o que vier antes.
+5. Nenhuma exceção vigente. A única registrada, **CVE-2026-102554** (Guava 33.6.0 empacotado na imagem do Keycloak 26.8.2),
+   foi encerrada em 2026-12-20 com o Keycloak 26.8.3. Não trocamos bibliotecas internas da imagem oficial, porque isso cria
+   uma combinação não suportada pelo projeto Keycloak.
 
 ## Alternativas consideradas
 
@@ -41,4 +41,4 @@ shell e templates FreeMarker não têm analisador no SonarQube Community.
 - **Positivas**: nenhuma mudança entra sem build, testes, verificação estática e varredura; exceções têm dono e prazo.
 - **Negativas / riscos**: CI mais lento (o teste de integração sobe o Keycloak); Quality Gate no CI depende de um
   SonarQube alcançável pelos runners.
-- **Ações decorrentes**: rever a exceção do Guava até 2026-12-12; proteção da branch `main` exigindo o CI verde.
+- **Ações decorrentes**: proteção da branch `main` exigindo o CI verde.
