@@ -1,6 +1,6 @@
 # Keycloak do Workspace
 
-Keycloak 26.8.2 do Workspace, reproduzível localmente com Docker, com o realm `workspace` versionado e as
+Keycloak 26.8.3 do Workspace, reproduzível localmente com Docker, com o realm `workspace` versionado e as
 extensões (SPIs) do Workspace:
 
 | Extensão | SPI | O que faz |
@@ -312,7 +312,6 @@ versão no `pom.xml` e no `Dockerfile`, e backup do volume `keycloak-db-data` an
 
 ## Pendências
 
-- Rever a exceção do Guava (CVE-2026-102554) até 2026-12-12 ou no próximo upgrade do Keycloak (ADR-0005).
 - Produção: input GELF com mTLS e rede dedicada (ADR-0004), tracing com backend de traces (R6).
 - Enumeração por tempo e ausência de rate limit do Keycloak para contas só do Legado: riscos aceitos (ADR-0006); mitigação
   futura com rate limit/atraso uniforme.
