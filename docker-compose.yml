@@ -25,7 +25,7 @@ services:
 
   keycloak:
     build: .
-    image: workspace-keycloak:0.4.1
+    image: workspace-keycloak:0.4.2
     # Teto de memória: um serviço não derruba os demais na VM do WSL2 (20 GB, ver ~/.wslconfig).
     mem_limit: 1536m
     # --import-realm ignora realms que já existem no banco: reiniciar não sobrescreve configuração feita depois.
@@ -122,7 +122,7 @@ services:
   # grant). Serviço à parte, com a mesma imagem (que já traz o kcadm): roda depois do healthcheck e termina.
   # Roda a cada "docker compose up"; para reaplicar: docker compose run --rm provisioner
   provisioner:
-    image: workspace-keycloak:0.4.1
+    image: workspace-keycloak:0.4.2
     entrypoint: ["bash", "/provisioning/provision.sh"]
     environment:
       KC_URL: http://keycloak:8080

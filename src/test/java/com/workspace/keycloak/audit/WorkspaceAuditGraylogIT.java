@@ -74,7 +74,7 @@ class WorkspaceAuditGraylogIT {
                 "\"version\":\"1.1\"",
                 "\"level\":4",
                 "\"_service_name\":\"keycloak\"",
-                "\"_keycloak_version\":\"26.8.3\"",
+                "\"_keycloak_version\":\"26.8.4\"",
                 "\"_user_id\":\"" + userId + "\"",
                 "\"_client_id\":\"" + CLIENT_ID + "\"",
                 "\"_error\":\"invalid_user_credentials\"",
