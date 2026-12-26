@@ -253,6 +253,15 @@ Ficam no [`cadastro`](https://github.com/cfo-cassiooliveira/cadastro) (`./script
 os cenários da migração são cobertos por `LegacyLoginIT`, `LegacyResetIT`, `LegacyMigrationCompletionIT` e
 `LegacyMigrationEdgeCasesIT` (Legado simulado) dentro do `./scripts/build.sh`.
 
+## Acesso pelo DBX (opcional, só local)
+
+O `docker-compose.dbx.yml` publica o PostgreSQL em `127.0.0.1:5432` para o cliente de banco DBX. Sem ele a porta fica
+fechada. Some o arquivo aos outros `-f` sempre que recriar o PostgreSQL:
+
+```bash
+docker compose -f docker-compose.yml -f docker-compose.dbx.yml up -d postgres
+```
+
 ## Graylog
 
 ```bash

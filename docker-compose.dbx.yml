@@ -1,0 +1,6 @@
+# Uso local com o DBX (cliente de banco): publica o PostgreSQL só no loopback do host.
+# Sobe com: docker compose -f docker-compose.yml -f docker-compose.dbx.yml up -d postgres
+services:
+  postgres:
+    ports:
+      - "127.0.0.1:5432:5432"
