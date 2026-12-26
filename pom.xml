@@ -7,13 +7,13 @@
 
     <groupId>com.workspace.keycloak</groupId>
     <artifactId>workspace-keycloak-extensions</artifactId>
-    <version>0.4.1</version>
+    <version>0.4.2</version>
     <packaging>jar</packaging>
     <name>Workspace Keycloak Extensions</name>
 
     <properties>
         <!-- A versão do Keycloak precisa ser a mesma da imagem no Dockerfile. -->
-        <keycloak.version>26.8.3</keycloak.version>
+        <keycloak.version>26.8.4</keycloak.version>
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>

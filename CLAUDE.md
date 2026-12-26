@@ -5,7 +5,7 @@
 
 ## Produto
 
-- **Propósito**: provedor de identidade (Keycloak 26.8.3) do Workspace, com extensões próprias (SPIs) e realm versionado.
+- **Propósito**: provedor de identidade (Keycloak 26.8.4) do Workspace, com extensões próprias (SPIs) e realm versionado.
 - **Usuários**: usuário final (login), administrador do Keycloak, segurança/operação (auditoria), desenvolvedor (SPIs).
 - **Bounded context**: Identity — dono do PostgreSQL `keycloak` (schema gerido pelo próprio Keycloak).
 - **Fora de escopo**: clients de aplicações (nascem com cada aplicação), produção/cluster/HTTPS próprio.

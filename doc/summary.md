@@ -3,7 +3,7 @@
 Status da spec: Em revisão. Projeto `keycloak` v0.4.0 (pom). Resumo derivado da especificação, das tarefas e do código.
 
 ## Objetivo
-Keycloak 26.8.3 próprio (Art. IV.2), reproduzível com `docker compose`, endurecido, com SPIs: auditoria sem dados pessoais e tema de login PT-BR. Evoluiu para migração sob demanda do Legado, Graylog e client `grafana`.
+Keycloak 26.8.4 próprio (Art. IV.2), reproduzível com `docker compose`, endurecido, com SPIs: auditoria sem dados pessoais e tema de login PT-BR. Evoluiu para migração sob demanda do Legado, Graylog e client `grafana`.
 
 ## Decisões-chave
 - Java 21 + Maven, build/testes em container; JAR em `/opt/keycloak/providers`, imagem otimizada (ADR-0001).
